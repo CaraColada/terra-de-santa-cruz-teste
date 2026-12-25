@@ -1,0 +1,4 @@
+import{Sn as e}from"./index-B3mKYZ1U.js";var t=`logDepthDeclaration`,n=`#ifdef LOGARITHMICDEPTH
+uniform float logarithmicDepthConstant;varying float vFragmentDepth;
+#endif
+`;e.IncludesShadersStore[t]||(e.IncludesShadersStore[t]=n);var r={name:t,shader:n};export{r as t};
